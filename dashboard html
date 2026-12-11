@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang ="en">
+  <head>
+  <meta charset ="UTF-8">
+  <meta name ="viewport"
+  content="width=device-width,
+  initial-scale=1.0">
+  <title>BizAdvisor-Dashboard</title>
+  <style>
+  *{
+      box-sizing :boreder-box;
+      margin:0;
+      padding:0;
+}
+ body{
+   font-family:Arial,
+  sand-serif;
+            background:#f1f5f9;
+            color:#172554
+ }
+  header{ 
+    background:#102a56
+      color:white;
+       padding:20px   30px;
+       display:flex;
+       justify-content:
+  space-between;
+           align-items:center;
+  }
+  header h2 {
+            font-size :24px
+  }
+header a{
+        color:white;
+        text-decorations:none;
+}
+.contaier{
+      padding:30px;
+}
+.welcome{
+  margin-bottom:30px;
+}
+.welcome h1{
+  margin-bottom:10px;
+}
+.cards{
+  display :grid;
+   grid-template-columns:
+      repeat(auto-fit,minmax(220px, fr));
+             gap:20px;
+}
+   .cards{
+     background :white;
+      padding:25px;
+      border-radius:10px;
+      box-shadows:0  3px 12px;
+  #00000010;
+   }
+.card h3 {
+    color:#2563eb;
+    margin-bottom:15px;
+}
+.card p{ 
+    color :#64748b;
+    line-height:1.6;
+}
+.card a {
+     display:inline-block
+       margin-top:18px;
+       background:#2563eb;
+       color:white;
+       padding:10px   16px;
+       border-radius:5px;
+       text-decoration:none;
+}
+.card a :hover{
+          background:#1d4ed8
+}
+.section{
+  margin-top:18px;
+}
+.section h2{
+  margin-bottom:18px;
+}
+.notice{
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  line-height:1.8;
+}
+footer{
+  text-align:center;
+  padding:25px;
+  color:#64748b;
+}
+@media(max-width:600px){
+  header{
+    padding:18px;
+  }
+  .container{
+    padding:18px;
+  }
+}
+</style>
+  </head>
+  <body>
+  <header>
+    <h2>BizAdvisor</h2>
+  <a href="login.html">logout</a>
+  </header>
+  <main class="container">
+    <div class ="welcome">
+  <h1>Welcome to your  Dashboard</h1>
+  <p>
+        Manage your business,
+  finances
+             and important records in
+  one place.
+         </p>
+  </div>
+  <div class ="cards">
+     <h3>Business Advisory</
+  h3>
+          <p>
+                 Access business
+  planning,
+                 management guidance
+  and 
+             growth strategies .
+           </p>
+  <a herf ="#">Explorer</a>
+  <div class ="card">
+  <h3>Financial Advisory</
+  h3>
+             <p>
+                    Explore budgeting,
+                    financial planning
+  and
+                    financial analysis
+  tools
+         </p>
+         <a herf="#">Explore</h3>
+        </div>
+           <div class="card">
+             <h3> Records storage</h3>
+             <p>
+                 Organize your
+  business
+                       documents and 
+  important
+                         financial rcords
+              </p>
+             <a href="#">View
+  Records</a>
+                 </div>
+                 <div class ="card">
+                 <h3>My Profile</h3>
+                 <p>
+                    Manage your personal
+                    information and
+  account
+                  settings.
+              </p>
+              <a herf="#">View
+profiles</a>
+             </div>
+             <section class ="section">
+             <h2>Account Overview</h2>
+             <div class="notice"
+         <p><strong>Account;</
+  strong>BizAdvisor</p>
+           <p><strong>Account:</
+strong>User Dashboard</p>
+       <p><strong>Status:</
+strong>Development</p>
+             <p>
+                 <strong>services::</
+strong>
+                   Business,Finance
+and Records Management
+           </p>
+     </div>
+   </section>
+</main>
+<footer>
+   <p>
+       &copy;2026 BizAdvisor.
+       All Rights Reserved.
+  </p>
+</footer>
+
+</body>
+  </html>
+  
