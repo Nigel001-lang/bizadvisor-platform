@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+   <meta charset="UTF-8">
+   <meta name ="viewport"
+content="width =device-width,
+initial -scale=1.0">
+  <title >BizAdvisor-Create Account  </
+    title>
+    <style>
+      *{
+        box-sizing:boreder-box;
+      }
+      body{
+        margin:0;
+        padding:30px 15px
+        font-family:Arial,
+    sans-serif;
+        background :#eaf0fa;
+        display:flex;
+        justify-content:center;
+        alignment-items
+        min-height:100vh;
+      }
+      .register-container{
+        background:white;
+        width:100% ;
+        max-width:450px;
+        padding:35px;
+        boreder-radius:12px;
+        box-shadow:0 5px  20px
+  #00000015
+      }
+      h1{
+        text-align :center;
+        color:#102a56;
+      }
+      .subtitle{
+        texr-align:center;
+        color:#64748b;
+        margin-bottom:25px;
+      }
+      label{
+        display:block;
+        margin-bottom:8px;
+        font-weight:bold;
+        color:#172554;
+      }
+      input{
+        width:100%;
+        padding:13px;
+        margin-bottom:18px;
+        border-radius:6px;
+      }
+      input:focus{
+        outline :2px solid #2563eb;
+      }
+      button{
+        width:100%;
+        padding:14px;
+        background:#2563eb
+        color:white;
+        border:none ;
+        border-radius:6px;
+        font-size:16px;
+        cursor:pointer ;
+      }
+      .links{
+        text-align:center;
+        margin-top:20px;
+      }
+      a{
+        color :#2563eb;
+        text-decoration:none;
+      }
+      .message{
+        margin-top:15px;
+        text-align:center;
+        font-size:14px;
+      }
+      </style>
+  </head>
+    <body>
+      <div class ="register-container">
+        <h1>BizAdvisor</h1>
+        <p class ="subtitle ">
+          Create your Account and get started
+        </p>
+        <form id ="registerForm ">
+          <labe for = "fullname ">FullName </labe>
+             <input
+               type="text "
+               id="fullname "
+               placeholder="Enter your fullname "
+               autocomplete="name "
+               required
+               >
+          <label for= "email"> Email Address </label>
+                  <input
+                    type="email"
+                    id= 'email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                    >
+                    <label for ="phone "> Phone Number</label>
+                    <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Enter your phone number"
+                     autocomplete="new-password"
+                                 required
+                    >
+                    <label
+        for ="confirmationPassword">
+                    confirmation Password
+                    </label>
+                    <input
+                          type= "password"
+                           id="confirmtionPassword"
+                           placeholder="confirm your password"
+                            minlength="8"
+autocomplete="new-password"
+                    required
+                    >
+                    <button type="submit">
+                    Create Account
+                    </button>
+                    <p id ="message"
+class="message "></p>
+                    </form>
+                    <div class ="links ">
+                    <a herf ="index.html"Back to Homepage </a>
+                    </div>
+                    <script>
+                     const form =
+document.getElementaryById("registerForm");
+                form.addEventListener("submit",
+                    function(event){
+                      event.preventDefault();
+                    const password=
+document .getElementaryById ("confirmPassword
+").value;
+                    const messsage=
+      document.getElemntById ("message");
+                    if(password! ==
+      confirmPassword) {
+                    message.style.color=
+      "red";
+                    message.textContent=
+                       "password do not
+      match!";
+                    return;
+                    }
+                    message.style.color=
+      "green";
+                    message.textContent=
+                    "Regestration form
+        validated !Account creation will be 
+        connected securely in a later step.";
+                    });
+                    </script>
+                    </body>
+                    </html>
+        
